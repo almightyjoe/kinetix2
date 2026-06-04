@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Kinetix2
+Comment=Code the Classics 2 Kinetix game with high score tracking
+Exec=python3 -m pgzero kinetix2.py
+Path=/home/joe/rescue_gran_prix/kinetix2
+Icon=kinetix
+Terminal=false
+Type=Application
+Categories=Application;Game;
+StartupNotify=false
